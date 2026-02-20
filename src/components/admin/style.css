@@ -1,0 +1,18 @@
+.sidebar-menu li {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.sidebar-menu li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.sidebar-menu li a:hover {
+  color: #0d6efd;
+}
+
+.sidebar {
+  border-radius: 8px;
+}

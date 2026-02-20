@@ -1,0 +1,19 @@
+.bg-footer {
+  background-color: #385364; /* Same dark blue shade */
+}
+
+.footer-link {
+  text-decoration: none;
+  color: #ffffffcc;
+  display: block;
+  margin-bottom: 8px;
+  transition: 0.3s;
+}
+
+.footer-link:hover {
+  color: #ffffff;
+}
+
+hr {
+  opacity: 0.2;
+}
