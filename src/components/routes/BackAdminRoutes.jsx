@@ -64,7 +64,7 @@ const BackAdminRoutes = () => {
           }
         />
         <Route
-          path="/admin/brand/create"
+          path="/admin/brands/create"
           element={
             <AdminRoute>
               <BrandCreate />
@@ -96,7 +96,7 @@ const BackAdminRoutes = () => {
           }
         />
         <Route
-          path="/admin/product/edit/:id"
+          path="/admin/products/edit/:id"
           element={
             <AdminRoute>
               <ProductEdit />
