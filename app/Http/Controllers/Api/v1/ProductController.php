@@ -62,7 +62,7 @@ class ProductController extends Controller
         $product->quantity = $request->quantity;
         $product->status = $request->status;
         $product->featured = $request->featured;
-        $product->sizes = $request->sizes;
+        $product->sizes = $request->sizes ? explode(',', $request->sizes) : null;
 
         if ($request->hasFile('images')) {
             $images = [];
@@ -111,7 +111,7 @@ class ProductController extends Controller
      */
     public function update(Request $request, string $id)
     {
-        //
+        dd($request->all());
         $product = Product::find($id);
         if (!$product) {
             return response()->json([
@@ -130,7 +130,11 @@ class ProductController extends Controller
         $product->quantity = $request->quantity;
         $product->status = $request->status;
         $product->featured = $request->featured;
-        $product->sizes = $request->sizes;
+
+        $product->sizes = $request->sizes ? explode(',', $request->sizes) : null;
+
+
+
         if ($request->hasFile('images')) {
             $images = [];
             foreach ($request->file('images') as $image) {
